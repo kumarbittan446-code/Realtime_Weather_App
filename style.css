@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+  width: 100%;
+  border-radius: 25px;
+  padding: 25px;
+  text-align: center;
+  color: #333;
+
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.city {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.temp {
+  font-size: 48px;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.condition {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+img {
+  width: 90px;
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* 📱 Mobile full-screen feel */
+@media (max-width: 480px) {
+  body {
+    align-items: flex-start;
+    padding-top: 40px;
+  }
+
+  .container {
+    max-width: 100%;
+  }
+
+  .card {
+    border-radius: 20px;
+    padding: 20px;
+  }
+
+  .temp {
+    font-size: 42px;
+  }
+}
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #333;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInOut 5s ease forwards;
+  z-index: 999;
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  10% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+
+.time {
+  font-size: 16px;
+  margin-top: 8px;
+  color: #444;
+}
+
+.timezone {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 10px;
+}
